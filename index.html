@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salma Marouani | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@400;600;800&family=Rubik+Bubbles&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Google Browser Screen -->
+    <div id="browser-screen">
+        <div class="browser-window">
+            <div class="browser-header">
+                <div class="browser-logo">
+                    <div class="logo-icon">S</div>
+                    <span>Salma Browser</span>
+                </div>
+                <div class="window-controls">
+                    <div class="window-btn close-btn"></div>
+                    <div class="window-btn minimize-btn"></div>
+                    <div class="window-btn maximize-btn"></div>
+                </div>
+            </div>
+            <div class="browser-content">
+                <div class="google-logo">
+                    <img src="img/4.png" alt="">
+                </div>
+                <div class="search-container">
+                    <div class="search-box" id="search-box">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="search-input" value="Who is Salma Marouani?" readonly>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Portfolio Content -->
+    <div id="portfolio-content">
+        <header id="main-header">
+           
+            <div class="nav-buttons">
+                <button class="nav-btn active a" data-target="hero">Home</button>
+                <button class="nav-btn" data-target="about">About</button>
+                <button class="nav-btn" data-target="skills">Skills</button>
+                <button class="nav-btn" data-target="projects">Projects</button>
+                <button class="nav-btn b" data-target="contact">Contact</button>
+            </div>
+        </header>
+        
+        <section id="hero" class="full-screen-section">
+            <div class="hero-content">
+                <img src="img/2.png" alt="Salma Marouani" class="salma" >
+                
+                <div class="hero-buttons">
+                    <a href="#" class="fun-btn">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                   
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="full-screen-section">
+            <div class="about-section">
+                <img src="img/5.png" alt="about me">
+                <div class="about-container">
+                    <img src="img/11.png" alt="" class="profile-img">
+                    <div class="about-text">
+                        <p>I'm a passionate Full-Stack Web Developer with expertise in the MERN stack. I love creating user-centered, scalable web applications that solve real-world problems.</p>
+                    <p>Currently pursuing a degree in Computer Science, I've strengthened my skills through academic projects and a web development internship at ARK-x Academy.</p>
+                    <p>My goal is to grow as a professional developer, contribute to innovative projects, and continuously learn modern technologies.</p>
+
+                    </div>
+
+                </div>
+            </div>
+            
+        </section>
+        
+        <section id="skills" class="full-screen-section">
+            <div class="skills-content">
+                <img src="img/6.png" alt="my skills">
+                <div class="skills-carousel">
+                    <div class="skill-item">
+                        <i class="fab fa-js-square skill-icon"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react skill-icon"></i>
+                        <span>React</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-node-js skill-icon"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database skill-icon"></i>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-html5 skill-icon"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt skill-icon"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <!-- Duplicate for continuous carousel -->
+                    <div class="skill-item">
+                        <i class="fab fa-js-square skill-icon"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react skill-icon"></i>
+                        <span>React</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-node-js skill-icon"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-database skill-icon"></i>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-html5 skill-icon"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt skill-icon"></i>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="projects" class="full-screen-section">
+            <div class="projects-content">
+                <img src="img/7.png" alt="my projects">
+                <div class="projects-container">
+                    <div class="project-card" draggable="true">
+                        <h3>Blog App</h3>
+                        <p>A complete CRUD system for blog posts with RESTful APIs and dynamic content storage.</p>
+                        <div class="tech-icons">
+                            <i class="fab fa-node-js tech-icon"></i>
+                            <i class="fas fa-database tech-icon"></i>
+                            <i class="fas fa-server tech-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-card" draggable="true">
+                        <h3>ChronoDoro App</h3>
+                        <p>Productivity tool with a Pomodoro timer & interactive task list to help users boost focus.</p>
+                        <div class="tech-icons">
+                            <i class="fab fa-html5 tech-icon"></i>
+                            <i class="fab fa-css3-alt tech-icon"></i>
+                            <i class="fab fa-js-square tech-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-card" draggable="true">
+                        <h3>Movie App</h3>
+                        <p>Responsive interface to browse and search movies dynamically with external API integration.</p>
+                        <div class="tech-icons">
+                            <i class="fab fa-react tech-icon"></i>
+                            <i class="fas fa-code tech-icon"></i>
+                            <i class="fas fa-film tech-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="full-screen-section">
+            <div class="contact-content">
+                <img src="img/8.png" alt="contact me" style="padding-top: 40px;">
+                <form class="contact-form" id="contact-form">
+                    <h3 style="color: var(--gold); margin-bottom: 20px; text-align: center;">Send a Message</h3>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+        
+        <footer>
+            <div class="container">
+                <div class="social-section">
+                    <img src="img/10.png" alt="follow me" width="250px">
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>© 2023 Salma Marouani. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
